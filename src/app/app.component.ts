@@ -1,12 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { FileManagerComponent } from './file-manager/file-manager.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  standalone: true,
+  imports: [FileManagerComponent],
+  template: `<app-file-manager></app-file-manager>`,
 })
-export class AppComponent {
-  title = 'file-manager-app';
-}
+export class AppComponent { }
